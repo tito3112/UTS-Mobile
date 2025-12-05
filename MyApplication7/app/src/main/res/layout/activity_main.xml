@@ -1,0 +1,233 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/t1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Form Pengisian Data Pasien Rumah Sakit Jiwa Alam Baka Sejahtera"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#FF0000"
+        android:gravity="center"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16sp"/>
+
+    <!-- Ganti ImageView dengan ImageButton -->
+    <ImageButton
+        android:id="@+id/imgbtn_photo"
+        android:layout_width="140dp"
+        android:layout_height="156dp"
+        android:layout_below="@+id/t1"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/photopasien"
+        android:scaleType="centerCrop"
+        android:contentDescription="Photo Pasien"
+        android:background="@android:color/transparent"/>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/imgbtn_photo"
+        android:layout_marginLeft="10dp"
+        android:layout_below="@+id/t1">
+
+        <EditText
+            android:id="@+id/edt_1"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:hint="Isi Nama Pasien:"
+            android:paddingTop="12dp" />
+
+        <EditText
+            android:id="@+id/edt_2"
+            android:hint="Isi Alamat Pasien:"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/edit_3"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:hint="Riwayat Penyakit"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ln_1"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/imgbtn_photo"
+        android:layout_marginTop="15dp">
+
+        <!-- Jenis Kelamin -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pilih jenis kelamin anda"
+            android:textSize="12sp"/>
+
+        <RadioGroup
+            android:id="@+id/rg_jenis_kelamin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/rd_pria"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pria"/>
+
+            <RadioButton
+                android:id="@+id/rd_wanita"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-20dp"
+                android:text="Wanita"/>
+        </RadioGroup>
+
+        <!-- Status Pernikahan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="20dp"
+            android:text="Pilih Status Pernikahan Anda"
+            android:textSize="12sp"/>
+
+        <RadioGroup
+            android:id="@+id/rg_status_nikah"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/rd_menikah"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-15dp"
+                android:text="Menikah"/>
+
+            <RadioButton
+                android:id="@+id/rd_tidak_menikah"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-20dp"
+                android:text="Tdk Menikah"/>
+
+            <RadioButton
+                android:id="@+id/rd_janda_duda"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-20dp"
+                android:text="Janda/Duda"/>
+        </RadioGroup>
+
+        <!-- Status Pekerjaan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="20dp"
+            android:text="Pilih Status Pekerjaan"
+            android:textSize="12sp"/>
+
+        <RadioGroup
+            android:id="@+id/rg_status_kerja"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/rd_kerja"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-15dp"
+                android:text="Bekerja"/>
+
+            <RadioButton
+                android:id="@+id/rd_tidakkerja"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tidak Bekerja"
+                android:layout_marginTop="-15dp"
+                android:layout_marginStart="16dp"/>
+        </RadioGroup>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="20dp"
+            android:text="Pilih Hobi Anda"
+            android:textSize="12sp"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <CheckBox
+                android:id="@+id/cb_membaca"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Membaca"/>
+
+            <CheckBox
+                android:id="@+id/cb_music"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Music"
+                android:layout_marginStart="16dp"/>
+
+            <CheckBox
+                android:id="@+id/cb_olahraga"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Olahraga"
+                android:layout_marginStart="16dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ln_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_below="@+id/ln_1"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/bt_save"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Save"/>
+
+        <Button
+            android:id="@+id/bt_clear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clear"
+            android:layout_marginStart="8dp"/>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/ln_2"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/t_display"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Save Data"/>
+    </ScrollView>
+
+</RelativeLayout>

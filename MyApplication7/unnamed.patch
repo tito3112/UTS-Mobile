@@ -1,0 +1,17 @@
+Index: app/src/main/java/com/example/myapplication/DetailActivity.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/app/src/main/java/com/example/myapplication/DetailActivity.java b/app/src/main/java/com/example/myapplication/DetailActivity.java
+--- a/app/src/main/java/com/example/myapplication/DetailActivity.java	
++++ b/app/src/main/java/com/example/myapplication/DetailActivity.java	(date 1764922320390)
+@@ -9,7 +9,7 @@
+ 
+ public class DetailActivity extends AppCompatActivity {
+ 
+-    private ImageView imgPhoto;
++    //private ImageView imgPhoto;
+     private TextView txtNama, txtAlamat, txtJenisKelamin, txtStatusNikah;
+     private TextView txtStatusKerja, txtHobi, txtRiwayat;
+     private Button btnKembali;
